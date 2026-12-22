@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dino Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="title-group">
+        <h1>Dino Runner</h1>
+        <p class="subtitle">Press <kbd>Space</kbd> / <kbd>↑</kbd> to jump, <kbd>↓</kbd> to duck</p>
+      </div>
+      <div class="scores" aria-live="polite">
+        <div class="score-box">
+          <span class="label">HI</span>
+          <span id="high-score">00000</span>
+        </div>
+        <div class="score-box current">
+          <span class="label">SCORE</span>
+          <span id="score">00000</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="game-shell">
+      <canvas id="game-canvas" width="900" height="280" aria-label="Dino Runner game canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Ready to run?</h2>
+          <p id="overlay-subtitle">Jump over cacti and duck under pterodactyls.</p>
+          <button id="start-btn" type="button">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <button id="jump-btn" type="button" class="control-btn">Jump (Space / ↑)</button>
+      <button id="duck-btn" type="button" class="control-btn">Duck (↓)</button>
+      <button id="mute-btn" type="button" class="control-btn secondary" aria-pressed="false">Sound: On</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
